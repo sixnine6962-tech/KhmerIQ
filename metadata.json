@@ -1,0 +1,6 @@
+{
+  "name": "ល្បែងផ្គុំរូបទាយពាក្យខ្មែរ",
+  "description": "ល្បែងផ្គុំរូបទាយពាក្យ និងសុភាសិតខ្មែរ បែប iOS Liquid Glass ជាមួយប្រព័ន្ធផ្ទៀងផ្ទាត់ OTP តាមអ៊ីមែល",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
